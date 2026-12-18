@@ -1,12 +1,10 @@
-//2
-
 "use server";
 
 import { desc, eq } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { db } from "@/db";
-import { moviesTable } from "@/db/schema"; //ma table je dois la changer par le nom de la fonctione que j'ai mise dans le schema
+import { moviesTable } from "@/db/schema";
 
 export async function getMovies() {
   return db.select().from(moviesTable).orderBy(desc(moviesTable.createdAt));
@@ -49,4 +47,3 @@ export async function deleteMovie(id: number) {
   revalidatePath("/");
   redirect("/");
 }
-// modifier toutes les fonctions avec les bonnes valeurs et supprimer si besoin

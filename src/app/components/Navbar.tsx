@@ -1,5 +1,3 @@
-//5
-// les href/... donne l'endroit sur lequel on atterit en cliquant sur le bouton
 import Link from "next/link";
 
 export function Navbar() {

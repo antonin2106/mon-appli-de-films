@@ -1,6 +1,3 @@
-//6
-
-// async → la page attend les données de la base AVANT de s'afficher (Server Component)
 import Link from "next/link";
 import { PageTitle } from "@/app/components/PageTitle";
 import { getMovies } from "@/lib/movies";

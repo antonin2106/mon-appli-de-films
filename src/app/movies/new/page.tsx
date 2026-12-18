@@ -1,5 +1,3 @@
-//7
-
 import { MovieForm } from "@/app/components/MovieForm";
 import { PageTitle } from "@/app/components/PageTitle";
 import { addMovie } from "@/lib/movies";
@@ -12,4 +10,3 @@ export default function NewMoviePage() {
     </div>
   );
 }
-// juste la page pour l'ajout de film donc montre le form

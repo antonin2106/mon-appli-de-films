@@ -1,7 +1,3 @@
-//8
-//page qui montre les caractéristiques de chaque film
-//pas oublier de changer le nom des fonctions
-
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageTitle } from "@/app/components/PageTitle";

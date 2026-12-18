@@ -1,5 +1,3 @@
-//1
-
 import {
   pgTable,
   serial,
@@ -17,6 +15,3 @@ export const moviesTable = pgTable("movies", {
   createdAt: timestamp("created_at").defaultNow().notNull(),
   review: text("review").notNull(),
 });
-//notNull() = obligatoire
-//timestamp().defaultNow= date automatique
-//boolean("x") pour un booleen

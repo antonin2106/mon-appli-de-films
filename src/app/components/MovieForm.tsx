@@ -1,6 +1,3 @@
-//4
-//htmlfor relie le texte à sa case
-//pas oublier de changer le movie en ce qu'il faut pour l'examen sinon regarder le reste
 type Props = {
   action: (formData: FormData) => void;
   movie?: {
@@ -17,7 +14,6 @@ const labelClass = "text-sm font-medium";
 
 export function MovieForm({ action, movie }: Props) {
   return (
-    // action={action} → au clic sur Enregistrer, appelle la fonction reçue
     <form
       action={action}
       className="flex max-w-md flex-col gap-3 rounded-lg border bg-white p-6 shadow-sm"
